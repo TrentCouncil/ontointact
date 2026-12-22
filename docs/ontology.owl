@@ -7,7 +7,9 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:crmba="https://ontome.net/ns/crmba/"
      xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:kavala-ontology="http://www.semanticweb.org/int-act-project/kavala-ontology#"
      xmlns:int-act-ontology="http://www.semanticweb.org/int-act-project/int-act-ontology#">
     <owl:Ontology rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology">
         <owl:versionIRI rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology"/>
@@ -49,6 +51,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/language"/>
     
 
 
@@ -194,6 +203,17 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#P106_is_composed_of -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#P106_is_composed_of">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object"/>
+        <rdfs:label>P106 is composed of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about -->
 
 
@@ -249,10 +269,22 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose">
+        <rdfs:domain rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+        <rdfs:label>P21 had general purpose</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of -->
 
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"/>
         <rdfs:label xml:lang="en">P46 is composed of</rdfs:label>
@@ -289,7 +321,7 @@
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E1_CRM_Entity"/>
-        <rdfs:comment>P67 refers to</rdfs:comment>
+        <rdfs:label>P67 refers to</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -406,6 +438,7 @@
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#hasIdentificationTimeSpan">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#P4_has_time_span"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Identification"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
         <rdfs:label xml:lang="en">has Identification Time Span</rdfs:label>
     </owl:ObjectProperty>
     
@@ -416,6 +449,7 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#hasMegalithicComponents">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#StoneCircleOrCromlech"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
         <rdfs:label xml:lang="en">has Megalithic Components</rdfs:label>
@@ -454,6 +488,40 @@
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#P67_refers_to"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E31_Document"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E53_Place"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E94_Space_Primitive"/>
+        <rdfs:label>P171 at some place within</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"/>
+        <rdfs:label>P46i forms part of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#StoneCircleOrCromlech"/>
+        <rdfs:label>is Megalithic Component of</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -686,6 +754,96 @@
     
 
 
+    <!-- https://ontome.net/ns/crmba/BP11_is_connected_to -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP11_is_connected_to">
+        <rdfs:domain rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP13_used_specific_object -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP13_used_specific_object">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP14_re-used_specific_object -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP14_re-used_specific_object">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP15_is_equal_to -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP15_is_equal_to">
+        <rdfs:domain rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP1_is_section_of -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP1_is_section_of">
+        <rdfs:domain rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP2_is_constituent_of -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP2_is_constituent_of">
+        <rdfs:domain rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP3_is_spatial_temporary_equal_to -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP3_is_spatial_temporary_equal_to">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP4_terminates_the_constituency -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP4_terminates_the_constituency">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/BP5_initiates_the_constituency -->
+
+
+    <owl:ObjectProperty rdf:about="https://ontome.net/ns/crmba/BP5_initiates_the_constituency">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"/>
+        <rdfs:range rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+    </owl:ObjectProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -703,9 +861,7 @@
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Link">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E31_Document"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
         <rdfs:label xml:lang="en">Link</rdfs:label>
     </owl:DatatypeProperty>
@@ -793,6 +949,30 @@
      -->
 
 
+    
+
+
+    <!-- http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature -->
+
+
+    <owl:Class rdf:about="http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature">
+        <rdfs:comment>This class comprises identifiable features that are physically attached in an integral way to particular physical objects. An instance of S20 Physical Feature also represents the place it occupies with respect to the surrounding matter. More precisely, it is the maximal real volume in space that an instance of S20 Physical Feature is occupying during its lifetime with respect to the default reference space relative to which the feature is at rest. In cases of features on or in the surface of earth, the default reference is typically fixed to the closer environment of the tectonic plate or sea floor. In cases of features on mobile objects, the reference space is typically fixed to the geometry of the bearing object.
+Instances of E26 Physical Feature share many of the attributes of instances of E19 Physical Object. They may have a one-, two- or three-dimensional geometric extent, but there are no natural borders that separate them completely in an objective way from the carrier objects. For example, a doorway is a feature but the door itself, being attached by hinges, is not.
+Instances of E26 Physical Feature can be features in a narrower sense, such as scratches, holes, reliefs, surface colors, reflection zones in an opal crystal or a density change in a piece of wood. In the wider sense, they are portions of particular objects with partially imaginary borders, such as the core of the Earth, an area of property on the surface of the Earth, a landscape or the head of a contiguous marble statue. They can be measured and dated, and it is sometimes possible to state who or what is or was responsible for them. They cannot be separated from the carrier object, but a segment of the carrier object may be identified (or sometimes removed) carrying the complete feature.
+This definition coincides with the definition of &quot;fiat objects&quot; (Smith and Varzi, 2000, pp.401-420), with the exception of aggregates of “bona fide objects”.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit -->
+
+
+    <owl:Class rdf:about="http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit">
+        <rdfs:comment>This class comprises connected portions of terrain or other solid structure on, in, or under the surface of earth or seafloor exhibiting some homogeneity of structure or substance and completely bounded by surfaces or discontinuities in substance or structure with respect to other portions of the terrain or surfaces of objects/finds.
+An instance of A8 Stratigraphic Unit may contain physical objects. The internal continuity and the boundaries of an instance of A8 Stratigraphic Unit should be of a kind that can be attributed to a single genesis event or process and have the potential to be observed.
+One genesis event may have created more than one SU. An instance of A8 Stratigraphic Unit is regarded to exist as long as a part of its matter is still in place with respect to a surrounding reference space such that its spatial features can be associated with effects of the genesis process of interest. Normally at least one of the surfaces (such as the lower one) from its genesis event will remain during its existence.
+This also implies that a certain degree of coherent (“conformal”) deformation is tolerable within its time-span of existence. Therefore the place an instance of A8 Stratigraphic Unit occupies can be uniquely identified with respect to the surrounding reference space of archaeological interest.</rdfs:comment>
+    </owl:Class>
     
 
 
@@ -1027,12 +1207,41 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E7_Activity"/>
+        <rdfs:label>E11 Modification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"/>
+        <rdfs:label>E12 Production</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing -->
 
 
     <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E70_Thing"/>
         <rdfs:label xml:lang="en">E18 Physical Thing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E19_Physical_Object -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E19_Physical_Object">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"/>
     </owl:Class>
     
 
@@ -1083,7 +1292,17 @@
     <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E26_Physical_Feature"/>
         <rdfs:comment>This class comprises pieces of land or sea floor. In contrast to the purely geometric notion of E53 Place, this class describes constellations of matter on the surface of the Earth or other celestial body, which can be represented by photographs, paintings and maps. Instances of E27 Site are composed of relatively immobile material items and features in a particular configuration at a particular location.</rdfs:comment>
-        <rdfs:label xml:lang="en">Site</rdfs:label>
+        <rdfs:label xml:lang="en">E27 Site</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E28_Conceptual_Object -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E28_Conceptual_Object">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E71_Human-Made_Thing"/>
+        <rdfs:label>E28 Conceptual Object</rdfs:label>
     </owl:Class>
     
 
@@ -1208,6 +1427,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"/>
+        <rdfs:label>E79 Part Addition</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E7_Activity -->
 
 
@@ -1218,11 +1447,21 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"/>
+        <rdfs:label>E80 Part Removal</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object -->
 
 
     <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E71_Human-Made_Thing"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E28_Conceptual_Object"/>
         <rdfs:label xml:lang="en">E89 Propositional Object</rdfs:label>
     </owl:Class>
     
@@ -1234,6 +1473,16 @@
     <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object"/>
         <rdfs:label xml:lang="en">E90 Symbolic Object</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E1_CRM_Entity"/>
+        <rdfs:label>E92 Spacetime Volume</rdfs:label>
     </owl:Class>
     
 
@@ -1332,6 +1581,17 @@
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#NaturalHeritageSite"/>
         <rdfs:comment>A naturally raised area of land, smaller than a mountain.</rdfs:comment>
         <rdfs:label xml:lang="en">Hill</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site"/>
+        <rdfs:comment>A place of significance recognised for its historical value</rdfs:comment>
+        <rdfs:label>Historical Site</rdfs:label>
     </owl:Class>
     
 
@@ -1599,6 +1859,17 @@
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Overseer -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Overseer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E21_Person"/>
+        <rdfs:comment>An individual responsible for supervising or directing the execution of a construction on behalf of a patron</rdfs:comment>
+        <rdfs:label>Overseer</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Paleoproterozoic -->
 
 
@@ -1640,6 +1911,17 @@
         <rdfs:comment>An idol in the shape of a plaque (engraved stone
 plaques)</rdfs:comment>
         <rdfs:label xml:lang="en">Plaque Idol</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E55_Type"/>
+        <rdfs:comment>Used to specify the function of a specific historical site</rdfs:comment>
+        <rdfs:label>Purpose</rdfs:label>
     </owl:Class>
     
 
@@ -1842,6 +2124,17 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site"/>
+        <rdfs:comment>A location within an urban setting recognised for its outstanding historical, architectural, or cultural value.</rdfs:comment>
+        <rdfs:label>Urban Heritage Site</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#List -->
 
 
@@ -1896,6 +2189,60 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- https://ontome.net/ns/crmba/B1_Built_Work -->
+
+
+    <owl:Class rdf:about="https://ontome.net/ns/crmba/B1_Built_Work">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E24_Physical_Human-Made_Thing"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"/>
+        <rdfs:comment>This class comprises instances of man-made things such as freestanding buildings, components of buildings, and complexes of buildings. It refers to man-made environments, typically large enough for humans to enter, serving a practical purpose, being relatively permanent and stable (AAT). Instances of built works are composed of parts that share an aspect of role, which often perform a distinct function.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/B2_Morphological_Building_Section -->
+
+
+    <owl:Class rdf:about="https://ontome.net/ns/crmba/B2_Morphological_Building_Section">
+        <rdfs:subClassOf rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <rdfs:comment>This class comprises instances of man-made things that are considered functional units for the whole building (e.g. rooms, foundations, roof, and so forth). A B2 is a geometric feature with volume and is a Spacetime Volume (E92). A B2 is composed of (P46) parts that are completely filled with matter (B3 Filled Morphological Building Section), which confines (AP12) empty spaces (B4 Empty Morphological Building Section) that are the result of the intentional disposition of a set of B3.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section -->
+
+
+    <owl:Class rdf:about="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E24_Physical_Human-Made_Thing"/>
+        <rdfs:subClassOf rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <rdfs:comment>This class comprises instances of man-made things that are completely filled with matter. Instances of Filled Morphological Building Section are components of the functional units of a built work. These elements like walls, floors and ceilings have properties such as dimensions, material etc. The intentional disposition of a set of B3 defines portions of space that are completely void, e.g. a window, a doorway and so forth.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section -->
+
+
+    <owl:Class rdf:about="https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section">
+        <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature"/>
+        <rdfs:comment>This class comprises identifiable features that are physically attached to particular physical objects. Instances of B4 Empty Morphological Building Section are components of the functional units that form a built work.
+Example of B4 are the empty spaces that are formed by their surrounding walls, floors and ceiling. Empty spaces are fundamental elements in modelling environments like BIM that need to have explicit space objects where the spaces are formed by the surrounding objects (Underwood et al. 2009). Instances of B4 are portions of the space resulting from the intentional disposition in the space of a set of Filled Morphological Building Sections. The void space must be intentionally obtained to serve a function for the building.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit -->
+
+
+    <owl:Class rdf:about="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit">
+        <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit"/>
+        <rdfs:comment>This class comprises instances of physical things that represents the minimal construction unit of a built work. The B5 Stratigraphic Building Unit is a constituent part of a B2 Morphological Building Section. The Stratigraphic Building Unit (B5) represents a single evidence of human activity intentionally performed on the building: e.g. the presence of mortar, vestments or any of the discontinuities of matter that can be observed on a wall surface. The term constituency is used within the model with the meaning: “the status of being a constituent part”.
+Instances of Stratigraphic Building Unit are, for example, a single wall or the various architectonic components that constitute the Morphologic Building Section.</rdfs:comment>
+    </owl:Class>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -1908,29 +2255,38 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.co-ode.org/ontologies/ont.owl#S3_I.K._Inha -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Continuity -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#S3_I.K._Inha">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Continuity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Cultural_Well-being"/>
+        <skos:prefLabel xml:lang="en">Continuity</skos:prefLabel>
     </owl:NamedIndividual>
     
 
 
-    <!-- http://www.co-ode.org/ontologies/ont.owl#S3_Pekka_Halonen -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Groundedness -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#S3_Pekka_Halonen">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Groundedness">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Environmental_Well-being"/>
+        <skos:prefLabel xml:lang="en">Groundedness</skos:prefLabel>
     </owl:NamedIndividual>
     
 
 
-    <!-- http://www.co-ode.org/ontologies/ont.owl#S3_Venny_Soldan-Brofeldt -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Presence -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.co-ode.org/ontologies/ont.owl#S3_Venny_Soldan-Brofeldt">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Presence">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"/>
+        <skos:prefLabel xml:lang="en">Presence</skos:prefLabel>
     </owl:NamedIndividual>
     
 
@@ -1956,7 +2312,9 @@ plaques)</rdfs:comment>
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_360_SiteView -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_360_SiteView"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_360_SiteView">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"/>
+    </owl:NamedIndividual>
     
 
 
@@ -1966,6 +2324,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_3DMFont1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/1naoY8hq2BimnrjTtYVWLWTx-zBnUwxYq</Link>
     </owl:NamedIndividual>
     
 
@@ -2031,25 +2390,6 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_Opening">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
-        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_WelcomingMessage"/>
-        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Language_Selection"/>
-        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Project_Partners"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_WelcomingMessage -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_WelcomingMessage"/>
-    
-
-
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont1 -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont1">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
     </owl:NamedIndividual>
     
 
@@ -2059,6 +2399,9 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/1ED0rXHAcXl8UII9MBp6Q0royT04-BC7j</Link>
     </owl:NamedIndividual>
     
 
@@ -2068,6 +2411,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2"/>
     </owl:NamedIndividual>
     
 
@@ -2077,6 +2422,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3"/>
     </owl:NamedIndividual>
     
 
@@ -2086,6 +2433,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4"/>
     </owl:NamedIndividual>
     
 
@@ -2095,6 +2444,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont6">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5"/>
     </owl:NamedIndividual>
     
 
@@ -2104,6 +2455,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
         <heightMeters rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.00</heightMeters>
     </owl:NamedIndividual>
     
@@ -2115,6 +2467,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
         <hasEngravings rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Crescent_and_Crozier"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2124,6 +2477,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2133,6 +2487,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2142,6 +2497,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2151,6 +2507,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5a">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2160,6 +2517,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5b">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2178,6 +2536,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M6a">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2187,6 +2546,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M7">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2196,6 +2556,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M8">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
     </owl:NamedIndividual>
     
 
@@ -2206,6 +2567,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Construction_of_Cromeleque_das_Fontaínhas">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
         <P8_took_place_on_or_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#S1_4000-3500"/>
     </owl:NamedIndividual>
     
 
@@ -2239,6 +2601,7 @@ plaques)</rdfs:comment>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M6a"/>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M7"/>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M8"/>
+        <kavala-ontology:P171_at_some_place_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_38.931079,_-8.121081"/>
         <format>HorseShoe_Shape</format>
         <rockType>Granite</rockType>
         <usagetypeMegalithism>Non-Funerary</usagetypeMegalithism>
@@ -2274,6 +2637,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont10_CF_M5a">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5a"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_8"/>
     </owl:NamedIndividual>
     
 
@@ -2283,6 +2647,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont11_Ontology_Model">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"/>
     </owl:NamedIndividual>
     
 
@@ -2292,6 +2657,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont12_Environment_3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"/>
     </owl:NamedIndividual>
     
 
@@ -2301,6 +2667,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont13_Museum_Pictures">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"/>
     </owl:NamedIndividual>
     
 
@@ -2310,6 +2677,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont14_Environment_4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"/>
     </owl:NamedIndividual>
     
 
@@ -2319,6 +2687,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont15_Environment_5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_11"/>
     </owl:NamedIndividual>
     
 
@@ -2328,6 +2697,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont16_Visitor_Pictures">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"/>
     </owl:NamedIndividual>
     
 
@@ -2337,6 +2707,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont17_Environment_6">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"/>
     </owl:NamedIndividual>
     
 
@@ -2346,6 +2717,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont18_Tourism_Scheme">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"/>
     </owl:NamedIndividual>
     
 
@@ -2355,6 +2727,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont19_CF_M5b">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_13"/>
     </owl:NamedIndividual>
     
 
@@ -2364,6 +2737,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont1_Environment">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1"/>
     </owl:NamedIndividual>
     
 
@@ -2383,6 +2757,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont2_CF_M2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M2"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_2"/>
     </owl:NamedIndividual>
     
 
@@ -2393,6 +2768,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont3_CF_M3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M3"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_3"/>
     </owl:NamedIndividual>
     
 
@@ -2403,6 +2779,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont4_CF_M4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M4"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_4"/>
     </owl:NamedIndividual>
     
 
@@ -2413,6 +2790,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont5_CF_M5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"/>
     </owl:NamedIndividual>
     
 
@@ -2422,6 +2800,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont6_ArcheologicalDrawings">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"/>
     </owl:NamedIndividual>
     
 
@@ -2432,6 +2811,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont7_CF_M6">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M6"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_6"/>
     </owl:NamedIndividual>
     
 
@@ -2441,6 +2821,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont8_Environment_2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"/>
     </owl:NamedIndividual>
     
 
@@ -2450,14 +2831,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont9_RecoveryAndExcavation">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"/>
     </owl:NamedIndividual>
-    
-
-
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Language_Selection -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Language_Selection"/>
     
 
 
@@ -2521,6 +2896,13 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Value_Alignment"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/1fRRH5Mdzo4jyQMnojvgPIM2khKdCbBEN</Link>
     </owl:NamedIndividual>
     
 
@@ -2530,6 +2912,12 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Loss/Grief"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Ritualizing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
     </owl:NamedIndividual>
     
 
@@ -2539,6 +2927,11 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
     </owl:NamedIndividual>
     
 
@@ -2548,6 +2941,14 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Value_Alignment"/>
+        <mentions rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Timelessness"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
     </owl:NamedIndividual>
     
 
@@ -2557,6 +2958,17 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Value_Alignment"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Cultural_Well-being"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Emotional_Well-being"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
     </owl:NamedIndividual>
     
 
@@ -2577,8 +2989,9 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project"/>
         <P46_is_composed_Of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont1_Environment"/>
+        <P46_is_composed_Of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/1ITARgGbSFG5A0PhdnjiWSLSUDIMMG88h</Link>
     </owl:NamedIndividual>
     
 
@@ -2757,13 +3170,6 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Project_Partners -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Project_Partners"/>
-    
-
-
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Restoration_of_Cromeleque_das_Fontaínhas -->
 
 
@@ -2774,22 +3180,12 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1 -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
-        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont10_Megalithic_Tourism -->
 
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont10_Megalithic_Tourism">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"/>
     </owl:NamedIndividual>
     
 
@@ -2799,6 +3195,62 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont11_Future_Directions">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont12_TalkingStone1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont12_TalkingStone1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont13_TalkingStone2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont13_TalkingStone2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont14_TalkingStone3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont14_TalkingStone3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont15_TalkingStone4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont15_TalkingStone4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont16_TalkingStone5 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont16_TalkingStone5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5"/>
     </owl:NamedIndividual>
     
 
@@ -2808,6 +3260,8 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/14GyxTNfyIdNSfkZnBxENSAWS94rN-SEd</Link>
     </owl:NamedIndividual>
     
 
@@ -2817,6 +3271,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont2_Cromlech_History">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_2"/>
     </owl:NamedIndividual>
     
 
@@ -2826,6 +3281,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont3_Lunar_Theory">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_3"/>
     </owl:NamedIndividual>
     
 
@@ -2835,6 +3291,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont4_Archeological_Context">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"/>
     </owl:NamedIndividual>
     
 
@@ -2845,6 +3302,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont6_Narrative_Texts">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_8"/>
     </owl:NamedIndividual>
     
 
@@ -2854,6 +3312,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont7_Ontology_Explanation">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"/>
     </owl:NamedIndividual>
     
 
@@ -2863,6 +3322,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont8_Museum_History">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"/>
     </owl:NamedIndividual>
     
 
@@ -2872,6 +3332,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont9_KeyAspectsTourism">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_11"/>
     </owl:NamedIndividual>
     
 
@@ -2881,6 +3342,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_VidFont1_Panoramic_Video1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <Link rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://drive.google.com/drive/folders/18OoC78PlRAg6KqPphIEZiGvIGcgc6WHh</Link>
     </owl:NamedIndividual>
     
 
@@ -2949,31 +3411,75 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCal1 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV1 -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCal1">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
     </owl:NamedIndividual>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal1 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV_Stones -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal1">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV_Stones">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
     </owl:NamedIndividual>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal2 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV1 -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal2">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Music -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Music">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Soundscape -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Soundscape">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
     </owl:NamedIndividual>
     
 
@@ -2987,11 +3493,21 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Base_App -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Base_App">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M1 -->
 
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3001,6 +3517,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M2">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3010,6 +3527,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M3">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3019,6 +3537,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M4">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3028,6 +3547,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M45">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3037,6 +3557,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M46">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3046,6 +3567,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M47">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3055,6 +3577,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M5">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"/>
+        <kavala-ontology:isMegalithicComponentOf rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
     </owl:NamedIndividual>
     
 
@@ -3077,9 +3600,26 @@ plaques)</rdfs:comment>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M46"/>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M47"/>
         <hasMegalithicComponents rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M5"/>
+        <kavala-ontology:P171_at_some_place_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_‘58.197541,_-6.7451450’"/>
         <format>Cruciform Shape</format>
         <rockType>Lewisian gneiss</rockType>
         <usagetypeMegalithism>Funerary</usagetypeMegalithism>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#MegalithicSite"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#SpiritualOrRitualSite"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#StoneCircleOrCromlech"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"/>
+        <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Uig"/>
+        <format>Circular</format>
+        <rockType>Lewisian gneiss</rockType>
     </owl:NamedIndividual>
     
 
@@ -3101,6 +3641,17 @@ plaques)</rdfs:comment>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
         <P8_took_place_on_or_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
         <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3000-2500"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_DM2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_DM2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
     </owl:NamedIndividual>
     
 
@@ -3194,6 +3745,36 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_360 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_360">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Aerial -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Aerial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Gallery -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Gallery">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_James_Matheson -->
 
 
@@ -3221,12 +3802,47 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCal1 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1 -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCal1">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Value_Alignment"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Emotional_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Hearing"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
     </owl:NamedIndividual>
     
 
@@ -3267,6 +3883,24 @@ plaques)</rdfs:comment>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Region"/>
         <hasClimate rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_OceanicClimate"/>
         <hasTypicalLandscape rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Open_Moorland"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"/>
     </owl:NamedIndividual>
     
 
@@ -3317,6 +3951,39 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Uig -->
 
 
@@ -3326,12 +3993,74 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCal1 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_3DModel_Site -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCal1">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_3DModel_Site">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
-        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Flyover -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Flyover">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_MoonCycle -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_MoonCycle">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S2_XR_Mobile_App -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S2_XR_Mobile_App">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
     </owl:NamedIndividual>
     
 
@@ -3401,6 +4130,90 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli5_Soundscape_Spring -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli5_Soundscape_Spring">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli6_Soundscape_Summer -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli6_Soundscape_Summer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli7_Soundscape_Autumn -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli7_Soundscape_Autumn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli8_Soundscape_Winter -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli8_Soundscape_Winter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli9_Music -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli9_Music">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
     </owl:NamedIndividual>
     
 
@@ -3419,6 +4232,15 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Eero_Järnefelt">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Exhibition_App -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Exhibition_App">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
     </owl:NamedIndividual>
     
 
@@ -3442,10 +4264,89 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_I.K._Inha -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_I.K._Inha">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli1 -->
 
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli2_360 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli2_360">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli3_Gallery_Environment -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli3_Gallery_Environment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli4_Gallery_Spring -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli4_Gallery_Spring">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli5_Gallery_Summer -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli5_Gallery_Summer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli6_Gallery_Autumn -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli6_Gallery_Autumn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli7_Gallery_Winter -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli7_Gallery_Winter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli8_VisualArt -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli8_VisualArt">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
     </owl:NamedIndividual>
@@ -3480,6 +4381,7 @@ plaques)</rdfs:comment>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#SpiritualOrRitualSite"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"/>
         <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Lieksa"/>
+        <kavala-ontology:P171_at_some_place_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_63.09444,_-_29.80861"/>
         <rockType>gneissGranadiorite</rockType>
         <rockType>gneissGranite</rockType>
         <rockType>gneissTrondhjemite</rockType>
@@ -3561,12 +4463,66 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1 -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Hearing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Smelling"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Environmental_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Ritualizing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Seeing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
     </owl:NamedIndividual>
     
 
@@ -3603,6 +4559,15 @@ plaques)</rdfs:comment>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#SpiritualOrRitualSite"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"/>
         <P89_falls_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pekka_Halonen -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pekka_Halonen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
     </owl:NamedIndividual>
     
 
@@ -3648,6 +4613,50 @@ plaques)</rdfs:comment>
     
 
 
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Uhrihalkeama -->
 
 
@@ -3674,12 +4683,1249 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1 -->
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Venny_Soldan-Brofeldt -->
 
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1">
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Venny_Soldan-Brofeldt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1_Mustarinta -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1_Mustarinta">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
         <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli2_Pirunkirkko -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli2_Pirunkirkko">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pirunkirkko"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli3_Flyover_SpringSummer -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli3_Flyover_SpringSummer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli4_Flyover_AutumnWinter -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli4_Flyover_AutumnWinter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S3_XR_Mobile_App -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_XR_Mobile_App">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1425 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1425">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1530s -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1530s">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"/>
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Water_Function"/>
+        <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Arches -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Arches">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Openings -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Openings">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Addition -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Addition">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"/>
+        <crmba:BP5_initiates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Arches"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Pillars -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Pillars">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Roman_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Roman_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Water_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Water_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav10_HalilBey2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav10_HalilBey2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav11_HalilBey3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav11_HalilBey3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav12_HalilBey4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav12_HalilBey4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav13_MehmetAli1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav13_MehmetAli1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav14_Songs1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav14_Songs1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav15_Soundscape1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav15_Soundscape1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav1_Aqueduct1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav1_Aqueduct1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav2_Aqueduct2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav2_Aqueduct2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav3_Aqueduct3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav3_Aqueduct3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav4_Aqueduct4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav4_Aqueduct4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav5_Fortress1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav5_Fortress1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav6_Fortress2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav6_Fortress2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav7_Fortress3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav7_Fortress3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav8_Fortress4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav8_Fortress4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav9_HalilBey1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav9_HalilBey1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Aqueduct -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Aqueduct">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
+        <P14_carried_out_by rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Pargali_Ibrahim_Pasha"/>
+        <P14_carried_out_by rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Suleiman_the_Magnificent"/>
+        <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1520–1530"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Halil_Bey_Mosque -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Halil_Bey_Mosque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
+        <P14_carried_out_by rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey"/>
+        <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1530s"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Kavala_Fortress -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Kavala_Fortress">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
+        <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1425"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Mehmet_Ali_Pasha_House -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Mehmet_Ali_Pasha_House">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"/>
+        <P14_carried_out_by rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha"/>
+        <hasConstructionTimeSpan rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1780–1790"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Eastern_Macedonia_and_Thrace -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Eastern_Macedonia_and_Thrace">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Region"/>
+        <hasClimate rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mediterrenean_Climate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Bastion -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Bastion">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Destruction -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Destruction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"/>
+        <crmba:BP4_terminates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Gates -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Gates">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Heritage_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Heritage_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Military_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Military_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Addition -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Addition">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"/>
+        <crmba:BP5_initiates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Towers -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Towers">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"/>
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Cultural_Function"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Music_Function"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Religious_Function"/>
+        <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Construction_Addition -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Construction_Addition">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"/>
+        <crmba:BP5_initiates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Selamlik"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Doorways -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Doorways">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Hamam -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Hamam">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Harem -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Harem">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Museum_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Museum_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Residential_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Residential_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Selamlik -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Selamlik">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP11_is_connected_to rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Harem"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav1_Gallery_Historical -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav1_Gallery_Historical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav2_Gallery_Museums -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav2_Gallery_Museums">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav3_Gallery_Panagia -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav3_Gallery_Panagia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Image"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Municipality"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"/>
+        <P89_falls_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Eastern_Macedonia_and_Thrace"/>
+        <kavala-ontology:P171_at_some_place_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_40.933333,_24.4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"/>
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Heritage_Function"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Military_Function"/>
+        <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mediterrenean_Climate -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mediterrenean_Climate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Climate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"/>
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B1_Built_Work"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Museum_Function"/>
+        <P21_had_general_purpose rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Residential_Function"/>
+        <P53_has_former_or_current_location rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Removal -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Removal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"/>
+        <crmba:BP4_terminates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Cultural_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Cultural_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Dome -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Dome">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Entrance -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Entrance">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Base -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Base">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Removal -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Removal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"/>
+        <crmba:BP4_terminates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Base"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_SBU -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_SBU">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Music_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Music_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Addition -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Addition">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"/>
+        <crmba:BP5_initiates_the_constituency rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Phase -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Phase">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"/>
+        <crmba:BP2_is_constituent_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space">
+        <rdf:type rdf:resource="https://ontome.net/ns/crmba/B2_Morphological_Building_Section"/>
+        <crmba:BP1_is_section_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Religious_Function -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Religious_Function">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Ritualizing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Injustice_Indignation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Tasting"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Anger"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Loss/Grief"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Loss/Grief"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Pride"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Narrating"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Respect"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Loss/Grief"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Ritualizing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Performing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Smelling"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Appreciation"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Loss/Grief"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Ritualizing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Anger"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Awe"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Touching"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Self-perception"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Value_Alignment"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+        <connects_to rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Collective_Belonging"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Hearing"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Nostalgia"/>
+        <mentions rdf:resource="http://www.w3.org/2004/02/skos/core#Visualizing"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"/>
+        <P89_falls_within rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Pargali_Ibrahim_Pasha -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Pargali_Ibrahim_Pasha">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Overseer"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav10_HalilBey2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav10_HalilBey2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav11_HalilBey3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav11_HalilBey3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav12_HalilBey4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav12_HalilBey4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav13_MehmetAli1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav13_MehmetAli1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav1_Aqueduct1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav1_Aqueduct1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav2_Aqueduct2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav2_Aqueduct2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav3_Aqueduct3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav3_Aqueduct3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav4_Aqueduct4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav4_Aqueduct4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav5_Fortress1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav5_Fortress1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav6_Fortress2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav6_Fortress2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav7_Fortress3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav7_Fortress3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav8_Fortress4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav8_Fortress4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav9_HalilBey1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav9_HalilBey1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav1_Refugees_Arriving -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav1_Refugees_Arriving">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav2_Tobacco_Workers -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav2_Tobacco_Workers">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav3_Community_Life -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav3_Community_Life">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav4_Flyover -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav4_Flyover">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav5_Loop_Aqueduct -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav5_Loop_Aqueduct">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav1_Refugees_Arriving"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav6_Loop_Fortress -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav6_Loop_Fortress">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav2_Tobacco_Workers"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav7_Loop_HalilBey -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav7_Loop_HalilBey">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Video"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"/>
+        <P165_incorporates rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav3_Community_Life"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_XR_Mobile_App -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_XR_Mobile_App">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#App"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Suleiman_the_Magnificent -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Suleiman_the_Magnificent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Timelessness -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Timelessness">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"/>
+        <skos:prefLabel xml:lang="en">Timelessness</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#Trust -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#Trust">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"/>
+        <skos:prefLabel xml:lang="en">Trust</skos:prefLabel>
     </owl:NamedIndividual>
     
 
@@ -3698,6 +5944,7 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont5_Cromlech_Excavation/Recovery">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Text"/>
+        <kavala-ontology:P46i_forms_part_of rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"/>
     </owl:NamedIndividual>
     
 
@@ -3716,6 +5963,72 @@ plaques)</rdfs:comment>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_63.09444,_-_29.80861">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Coordinates"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1520–1530 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1520–1530">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1780–1790 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1780–1790">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/int-act-ontology#S4_40.933333,_24.4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_40.933333,_24.4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Coordinates"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#S1_4000-3500 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#S1_4000-3500">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#S1_DM1 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#S1_DM1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#S3_DM3 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#S3_DM3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/int-act-project/kavala-ontology#S4_DM4 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/int-act-project/kavala-ontology#S4_DM4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"/>
+        <P129_is_about rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala"/>
     </owl:NamedIndividual>
     
 
@@ -3798,7 +6111,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Cultural_Expression">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"/>
         <skos:prefLabel xml:lang="en">Cultural Expression</skos:prefLabel>
     </owl:NamedIndividual>
     
@@ -3835,7 +6148,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Emotional_Connection">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"/>
         <skos:prefLabel xml:lang="en">Emotional Connection</skos:prefLabel>
     </owl:NamedIndividual>
     
@@ -3855,17 +6168,6 @@ plaques)</rdfs:comment>
     
 
 
-    <!-- http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences -->
-
-
-    <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences">
-        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <skos:prefLabel xml:lang="en">Emotions and Experiences</skos:prefLabel>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.w3.org/2004/02/skos/core#Environmental_Well-being -->
 
 
@@ -3875,6 +6177,17 @@ plaques)</rdfs:comment>
         <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Well-being"/>
         <skos:altLabel xml:lang="en">Safety</skos:altLabel>
         <skos:prefLabel xml:lang="en">Environmental well-being</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions">
+        <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:prefLabel xml:lang="en">Experiences and Emotions</skos:prefLabel>
     </owl:NamedIndividual>
     
 
@@ -3898,7 +6211,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Identity_and_Belonging">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"/>
         <skos:prefLabel xml:lang="en">Identity and Belonging</skos:prefLabel>
     </owl:NamedIndividual>
     
@@ -4064,7 +6377,7 @@ plaques)</rdfs:comment>
     <owl:NamedIndividual rdf:about="http://www.w3.org/2004/02/skos/core#Sensory_Experience">
         <rdf:type rdf:resource="http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"/>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"/>
+        <skos:broader rdf:resource="http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"/>
         <skos:prefLabel xml:lang="en">Sensory Experience</skos:prefLabel>
     </owl:NamedIndividual>
     

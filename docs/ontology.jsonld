@@ -36,28 +36,25 @@
   "@id" : "http://purl.org/dc/terms/description",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/language",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/license",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
-  "@id" : "http://www.co-ode.org/ontologies/ont.owl#S3_I.K._Inha",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
+  "@id" : "http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises identifiable features that are physically attached in an integral way to particular physical objects. An instance of S20 Physical Feature also represents the place it occupies with respect to the surrounding matter. More precisely, it is the maximal real volume in space that an instance of S20 Physical Feature is occupying during its lifetime with respect to the default reference space relative to which the feature is at rest. In cases of features on or in the surface of earth, the default reference is typically fixed to the closer environment of the tectonic plate or sea floor. In cases of features on mobile objects, the reference space is typically fixed to the geometry of the bearing object.\nInstances of E26 Physical Feature share many of the attributes of instances of E19 Physical Object. They may have a one-, two- or three-dimensional geometric extent, but there are no natural borders that separate them completely in an objective way from the carrier objects. For example, a doorway is a feature but the door itself, being attached by hinges, is not.\nInstances of E26 Physical Feature can be features in a narrower sense, such as scratches, holes, reliefs, surface colors, reflection zones in an opal crystal or a density change in a piece of wood. In the wider sense, they are portions of particular objects with partially imaginary borders, such as the core of the Earth, an area of property on the surface of the Earth, a landscape or the head of a contiguous marble statue. They can be measured and dated, and it is sometimes possible to state who or what is or was responsible for them. They cannot be separated from the carrier object, but a segment of the carrier object may be identified (or sometimes removed) carrying the complete feature.\nThis definition coincides with the definition of \"fiat objects\" (Smith and Varzi, 2000, pp.401-420), with the exception of aggregates of “bona fide objects”."
   } ]
 }, {
-  "@id" : "http://www.co-ode.org/ontologies/ont.owl#S3_Pekka_Halonen",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
-  } ]
-}, {
-  "@id" : "http://www.co-ode.org/ontologies/ont.owl#S3_Venny_Soldan-Brofeldt",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
+  "@id" : "http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises connected portions of terrain or other solid structure on, in, or under the surface of earth or seafloor exhibiting some homogeneity of structure or substance and completely bounded by surfaces or discontinuities in substance or structure with respect to other portions of the terrain or surfaces of objects/finds.\nAn instance of A8 Stratigraphic Unit may contain physical objects. The internal continuity and the boundaries of an instance of A8 Stratigraphic Unit should be of a kind that can be attributed to a single genesis event or process and have the potential to be observed.\nOne genesis event may have created more than one SU. An instance of A8 Stratigraphic Unit is regarded to exist as long as a part of its matter is still in place with respect to a surrounding reference space such that its spatial features can be associated with effects of the genesis process of interest. Normally at least one of the surfaces (such as the lower one) from its genesis event will remain during its existence.\nThis also implies that a certain degree of coherent (“conformal”) deformation is tolerable within its time-span of existence. Therefore the place an instance of A8 Stratigraphic Unit occupies can be uniquely identified with respect to the surrounding reference space of archaeological interest."
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology",
@@ -276,6 +273,21 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E7_Activity"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Continuity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Cultural_Well-being"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Continuity"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Coordinates",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -364,6 +376,24 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E53_Place"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E11 Modification"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E7_Activity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E12 Production"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -372,6 +402,12 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E70_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E19_Physical_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E1_CRM_Entity",
@@ -420,10 +456,19 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Site"
+    "@value" : "E27 Site"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E26_Physical_Feature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E28_Conceptual_Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E28 Conceptual Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E71_Human-Made_Thing"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E2_Temporal_Entity",
@@ -546,6 +591,15 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E39_Actor"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E79 Part Addition"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E7_Activity",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -556,6 +610,15 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E4_Period"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E80 Part Removal"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E11_Modification"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -563,7 +626,7 @@
     "@value" : "E89 Propositional Object"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E71_Human-Made_Thing"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E28_Conceptual_Object"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object",
@@ -574,6 +637,15 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "E92 Spacetime Volume"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E1_CRM_Entity"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E94_Space_Primitive",
@@ -677,6 +749,21 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#ArchaeologicalArtefact"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Groundedness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Environmental_Well-being"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Groundedness"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Hill",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -688,6 +775,18 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#NaturalHeritageSite"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A place of significance recognised for its historical value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Historical Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Identification",
@@ -806,11 +905,7 @@
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Link",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
-  }, {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
-  }, {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E31_Document"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1018,6 +1113,30 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#NaturalSoundscape"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Overseer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "An individual responsible for supervising or directing the execution of a construction on behalf of a patron"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Overseer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E21_Person"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P106_is_composed_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "P106 is composed of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E90_Symbolic_Object"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -1083,6 +1202,18 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "P21 had general purpose"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -1094,6 +1225,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P4_has_time_span",
@@ -1124,11 +1258,11 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P67_refers_to",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "P67 refers to"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E89_Propositional_Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "P67 refers to"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E1_CRM_Entity"
@@ -1228,6 +1362,33 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Idol"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Presence",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Presence"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Used to specify the function of a specific historical site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Purpose"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E55_Type"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Region",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -1306,7 +1467,10 @@
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_360_SiteView",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"
+  } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_38.931079,_-8.121081",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -1316,6 +1480,10 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_3DMFont1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/1naoY8hq2BimnrjTtYVWLWTx-zBnUwxYq"
+  } ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
   } ],
@@ -1367,52 +1535,70 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_Opening",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_WelcomingMessage"
-  }, {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Language_Selection"
-  }, {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Project_Partners"
-  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_App_WelcomingMessage",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
-}, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont1",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
-  } ]
-}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/1ED0rXHAcXl8UII9MBp6Q0royT04-BC7j"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont4",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont5",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_AudFont6",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
@@ -1423,6 +1609,9 @@
     "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
     "@value" : "4.00"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
@@ -1432,36 +1621,54 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#hasEngravings" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Crescent_and_Crozier"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M4",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5a",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5b",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
@@ -1474,18 +1681,27 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M6a",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M7",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M8",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
@@ -1494,6 +1710,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P8_took_place_on_or_within" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#S1_4000-3500"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
@@ -1542,6 +1761,9 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#usagetypeMegalithism" : [ {
     "@value" : "Non-Funerary"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_38.931079,_-8.121081"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"
   }, {
@@ -1581,66 +1803,99 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5a"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_8"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont11_Ontology_Model",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont12_Environment_3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont13_Museum_Pictures",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont14_Environment_4",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont15_Environment_5",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_11"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont16_Visitor_Pictures",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont17_Environment_6",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont18_Tourism_Scheme",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont19_CF_M5b",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_13"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont1_Environment",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
@@ -1656,6 +1911,9 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M2"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_2"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
@@ -1664,6 +1922,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M3"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_3"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
@@ -1674,6 +1935,9 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M4"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_4"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
@@ -1683,12 +1947,18 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M5"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont6_ArcheologicalDrawings",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
@@ -1698,24 +1968,30 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_CF_M6"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_6"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont8_Environment_2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont9_RecoveryAndExcavation",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
-}, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Language_Selection",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Leonor_Rocha",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
@@ -1758,30 +2034,115 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont2_TalkingStone1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/1fRRH5Mdzo4jyQMnojvgPIM2khKdCbBEN"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Value_Alignment"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Loss/Grief"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Ritualizing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Value_Alignment"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Timelessness"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Value_Alignment"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Cultural_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Emotional_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   } ]
@@ -1800,11 +2161,14 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project"
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/1ITARgGbSFG5A0PhdnjiWSLSUDIMMG88h"
   } ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_ImgFont1_Environment"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"
@@ -1980,9 +2344,6 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#PlaqueIdol"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Project_Partners",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
-}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Restoration_of_Cromeleque_das_Fontaínhas",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P8_took_place_on_or_within" : [ {
@@ -1992,7 +2353,25 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Restoration"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont10_Megalithic_Tourism",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont11_Future_Directions",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_12"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont12_TalkingStone1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
@@ -2004,50 +2383,108 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont10_Megalithic_Tourism",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont13_TalkingStone2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont3_TalkingStone2"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont11_Future_Directions",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont14_TalkingStone3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont4_TalkingStone3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont15_TalkingStone4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont5_TalkingStone4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont16_TalkingStone5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_NrtFont6_TalkingStone5"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont1_INT-ACT_Project",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/14GyxTNfyIdNSfkZnBxENSAWS94rN-SEd"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_1"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont2_Cromlech_History",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_2"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont3_Lunar_Theory",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_3"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont4_Archeological_Context",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_5"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont5_Cromlech_Excavation/Recovery",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_7"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont6_Narrative_Texts",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_8"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
   }, {
@@ -2056,24 +2493,37 @@
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont7_Ontology_Explanation",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_9"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont8_Museum_History",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_10"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_TextFont9_KeyAspectsTourism",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Panel_11"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_VidFont1_Panoramic_Video1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#Link" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://drive.google.com/drive/folders/18OoC78PlRAg6KqPphIEZiGvIGcgc6WHh"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
   } ]
@@ -2123,25 +2573,73 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCal1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_3DMCalIV_Stones",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#3DModel"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCal2",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Music",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_AudCalIV_Soundscape",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
@@ -2153,50 +2651,80 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Arrowhead"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Base_App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M2",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M3",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M4",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M45",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M46",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M47",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CL_M5",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
   } ]
@@ -2232,6 +2760,32 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#usagetypeMegalithism" : [ {
     "@value" : "Funerary"
   } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_‘58.197541,_-6.7451450’"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#MegalithicSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#SpiritualOrRitualSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#StoneCircleOrCromlech"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Uig"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#format" : [ {
+    "@value" : "Circular"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#rockType" : [ {
+    "@value" : "Lewisian gneiss"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"
   }, {
@@ -2263,6 +2817,17 @@
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_DM2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Excavation_of_CalanaisI",
@@ -2342,6 +2907,33 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_360",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Aerial",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_ImgCalIV_Gallery",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_James_Matheson",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -2360,10 +2952,64 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#LithicTool"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCal1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Value_Alignment"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Emotional_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Hearing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
@@ -2405,6 +3051,18 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Region"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Panel_2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Roll_up"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Patrick_Ashmore",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -2438,19 +3096,115 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#StoneTool"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_TextCalIV3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_Uig",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Parish"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCal1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_3DModel_Site",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisI"
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Animation3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_NrtCalIV3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_Flyover",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_VidCalIV_MoonCycle",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_CalanaisIV"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_XR_Mobile_App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S2_‘58.197541,_-6.7451450’",
@@ -2518,6 +3272,90 @@
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
   } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli5_Soundscape_Spring",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli6_Soundscape_Summer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli7_Soundscape_Autumn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli8_Soundscape_Winter",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_AudKoli9_Music",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
   } ]
@@ -2532,6 +3370,12 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Exhibition_App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Formation_of_Koli",
@@ -2549,7 +3393,76 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Climate"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_I.K._Inha",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli2_360",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli3_Gallery_Environment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli4_Gallery_Spring",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli5_Gallery_Summer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli6_Gallery_Autumn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli7_Gallery_Winter",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_ImgKoli8_VisualArt",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
@@ -2581,6 +3494,9 @@
     "@value" : "gneissGranite"
   }, {
     "@value" : "gneissTrondhjemite"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_63.09444,_-_29.80861"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"
@@ -2663,10 +3579,92 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Region"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Spiritual_Well-being"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Hearing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Smelling"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Environmental_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Ritualizing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Seeing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
@@ -2709,6 +3707,12 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#SpiritualOrRitualSite"
   }, {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pekka_Halonen",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pieni-Koli_Hill",
@@ -2762,6 +3766,54 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Romanticism"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_TextKoli4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_NrtKoli4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Uhrihalkeama",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P89_falls_within" : [ {
@@ -2792,13 +3844,1256 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"
   } ]
 }, {
-  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1",
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Venny_Soldan-Brofeldt",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Artist"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli1_Mustarinta",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli2_Pirunkirkko",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Pirunkirkko"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli3_Flyover_SpringSummer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_VidKoli4_Flyover_AutumnWinter",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_XR_Mobile_App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1425",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1520–1530",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1530s",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1780–1790",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_40.933333,_24.4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Coordinates"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Water_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Arches",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Openings",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Arches"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Pillars",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Roman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct_Water_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav10_HalilBey2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav11_HalilBey3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav12_HalilBey4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav13_MehmetAli1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav14_Songs1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav15_Soundscape1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav1_Aqueduct1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav2_Aqueduct2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav3_Aqueduct3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav4_Aqueduct4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav5_Fortress1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav6_Fortress2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav7_Fortress3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav8_Fortress4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_AudKav9_HalilBey1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Audio"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Aqueduct",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Pargali_Ibrahim_Pasha"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Suleiman_the_Magnificent"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1520–1530"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Halil_Bey_Mosque",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1530s"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Kavala_Fortress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1425"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Construction_of_Mehmet_Ali_Pasha_House",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P14_carried_out_by" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasConstructionTimeSpan" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_1780–1790"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Construction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Eastern_Macedonia_and_Thrace",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#hasClimate" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mediterrenean_Climate"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Region"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Bastion",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Destruction",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Byzantine_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Gates",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Heritage_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Military_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Towers",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Walls",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Cultural_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Music_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Religious_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Construction_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Selamlik"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Doorways",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Hamam",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Harem",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Museum_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Residential_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Selamlik",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP11_is_connected_to" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Harem"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav1_Gallery_Historical",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav2_Gallery_Museums",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_ImgKav3_Gallery_Panagia",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Image"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P89_falls_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Eastern_Macedonia_and_Thrace"
+  } ],
+  "http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_40.933333,_24.4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Municipality"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Heritage_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Fortress_Military_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mediterrenean_Climate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Climate"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P21_had_general_purpose" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Museum_Function"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_House_Residential_Function"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P53_has_former_or_current_location" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Church_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Cultural_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Dome",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Entrance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Base",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Removal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"
+  } ],
+  "https://ontome.net/ns/crmba/BP4_terminates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_Base"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Minaret_SBU",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Music_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Addition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"
+  } ],
+  "https://ontome.net/ns/crmba/BP5_initiates_the_constituency" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Ottoman_Phase",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "https://ontome.net/ns/crmba/BP2_is_constituent_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Prayer_Space",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "https://ontome.net/ns/crmba/BP1_is_section_of" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mosque_Religious_Function",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Purpose"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Ritualizing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Injustice_Indignation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Tasting"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Anger"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Loss/Grief"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Loss/Grief"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Pride"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Narrating"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Respect"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Loss/Grief"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Ritualizing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Performing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Smelling"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Appreciation"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Loss/Grief"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Ritualizing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Anger"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Awe"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Touching"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Responsibility_Stewardship"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Self-perception"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Value_Alignment"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#connects_to" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#mentions" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Collective_Belonging"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Hearing"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Nostalgia"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Visualizing"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Narrative"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P89_falls_within" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#CulturalHeritageSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Historical_Site"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Pargali_Ibrahim_Pasha",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Overseer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav10_HalilBey2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav10_HalilBey2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav11_HalilBey3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav11_HalilBey3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav12_HalilBey4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav12_HalilBey4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav13_MehmetAli1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Mehmet_Ali_Pasha_House"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav13_MehmetAli1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav1_Aqueduct1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav1_Aqueduct1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav2_Aqueduct2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav2_Aqueduct2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav3_Aqueduct3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav3_Aqueduct3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav4_Aqueduct4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav4_Aqueduct4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav5_Fortress1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav5_Fortress1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav6_Fortress2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav6_Fortress2"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav7_Fortress3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav7_Fortress3"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav8_Fortress4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav8_Fortress4"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_TextKav9_HalilBey1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_NrtKav9_HalilBey1"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav1_Refugees_Arriving",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav2_Tobacco_Workers",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav3_Community_Life",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav4_Flyover",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Panagia_Old_Town"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav5_Loop_Aqueduct",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Aqueduct"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav1_Refugees_Arriving"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav6_Loop_Fortress",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala_Fortress"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav2_Tobacco_Workers"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav7_Loop_HalilBey",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Halil_Bey_Mosque"
+  } ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P165_incorporates" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_VidKav3_Community_Life"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Video"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_XR_Mobile_App",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#App"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#SoundsOfTheTreeBranches",
@@ -2879,6 +5174,12 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#ArchaeologicalArtefact"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Suleiman_the_Magnificent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Patron/Promoter"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Text",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -2892,6 +5193,21 @@
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E31_Document"
   } ]
 }, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Timelessness",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Intellectual_Well-being"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Timelessness"
+  } ]
+}, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#TouristicSite",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -2903,6 +5219,21 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Trust",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Interpersonal_Well-being"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Trust"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#UrbanLandscape",
@@ -3080,6 +5411,9 @@
     "@language" : "en",
     "@value" : "has Identification Time Span"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P4_has_time_span"
   } ]
@@ -3098,6 +5432,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#P46_is_composed_Of"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf"
   } ]
 }, {
   "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#hasTypicalLandscape",
@@ -3206,6 +5543,90 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P171_at_some_place_within",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E53_Place"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "P171 at some place within"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E94_Space_Primitive"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "P46i forms part of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E18_Physical_Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#S1_4000-3500",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E52_TimeSpan"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#S1_DM1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S1_Cromeleque_das_Fontaínhas"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#S3_DM3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S3_Koli"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#S4_DM4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/int-act-project/int-act-ontology#P129_is_about" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#S4_Kavala"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Demonstrator"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#Urban_Heritage_Site",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "A location within an urban setting recognised for its outstanding historical, architectural, or cultural value."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "Urban Heritage Site"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E27_Site"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#isMegalithicComponentOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Menhir"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "is Megalithic Component of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#StoneCircleOrCromlech"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/kavala-ontology#P46i_forms_part_of"
   } ]
 }, {
   "@id" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#List",
@@ -3357,7 +5778,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
@@ -3406,7 +5827,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
@@ -3435,18 +5856,6 @@
     "@value" : "Emotional well-being"
   } ]
 }, {
-  "@id" : "http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
-  }, {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@language" : "en",
-    "@value" : "Emotions and Experiences"
-  } ]
-}, {
   "@id" : "http://www.w3.org/2004/02/skos/core#Environmental_Well-being",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -3464,6 +5873,18 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Environmental well-being"
+  } ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#Intangible_Feature"
+  }, {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Experiences and Emotions"
   } ]
 }, {
   "@id" : "http://www.w3.org/2004/02/skos/core#Hearing",
@@ -3493,7 +5914,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
@@ -3756,7 +6177,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Emotions_and_Experiences"
+    "@id" : "http://www.w3.org/2004/02/skos/core#Experiences_and_Emotions"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
@@ -4359,5 +6780,135 @@
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "Relates a concept to the concept scheme that it is a top level concept of."
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B1_Built_Work",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things such as freestanding buildings, components of buildings, and complexes of buildings. It refers to man-made environments, typically large enough for humans to enter, serving a practical purpose, being relatively permanent and stable (AAT). Instances of built works are composed of parts that share an aspect of role, which often perform a distinct function."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E24_Physical_Human-Made_Thing"
+  }, {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things that are considered functional units for the whole building (e.g. rooms, foundations, roof, and so forth). A B2 is a geometric feature with volume and is a Spacetime Volume (E92). A B2 is composed of (P46) parts that are completely filled with matter (B3 Filled Morphological Building Section), which confines (AP12) empty spaces (B4 Empty Morphological Building Section) that are the result of the intentional disposition of a set of B3."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of man-made things that are completely filled with matter. Instances of Filled Morphological Building Section are components of the functional units of a built work. These elements like walls, floors and ceilings have properties such as dimensions, material etc. The intentional disposition of a set of B3 defines portions of space that are completely void, e.g. a window, a doorway and so forth."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E24_Physical_Human-Made_Thing"
+  }, {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B4_Empty_Morphological_Building_Section",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises identifiable features that are physically attached to particular physical objects. Instances of B4 Empty Morphological Building Section are components of the functional units that form a built work.\nExample of B4 are the empty spaces that are formed by their surrounding walls, floors and ceiling. Empty spaces are fundamental elements in modelling environments like BIM that need to have explicit space objects where the spaces are formed by the surrounding objects (Underwood et al. 2009). Instances of B4 are portions of the space resulting from the intentional disposition in the space of a set of Filled Morphological Building Sections. The void space must be intentionally obtained to serve a function for the building."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.cidoc-crm.org/cidoc-crm/CRMsci/S20_Rigid_Physical_Feature"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "This class comprises instances of physical things that represents the minimal construction unit of a built work. The B5 Stratigraphic Building Unit is a constituent part of a B2 Morphological Building Section. The Stratigraphic Building Unit (B5) represents a single evidence of human activity intentionally performed on the building: e.g. the presence of mortar, vestments or any of the discontinuities of matter that can be observed on a wall surface. The term constituency is used within the model with the meaning: “the status of being a constituent part”.\nInstances of Stratigraphic Building Unit are, for example, a single wall or the various architectonic components that constitute the Morphologic Building Section."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.cidoc-crm.org/extensions/crmarchaeo/A2_Stratigraphic_Volume_Unit"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP11_is_connected_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP13_used_specific_object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP14_re-used_specific_object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E12_Production"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP15_is_equal_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B3_Filled_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP1_is_section_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP2_is_constituent_of",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B5_Stratigraphic_Building_Unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B1_Built_Work"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP3_is_spatial_temporary_equal_to",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E92_Spacetime_Volume"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP4_terminates_the_constituency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E80_Part_Removal"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
+  } ]
+}, {
+  "@id" : "https://ontome.net/ns/crmba/BP5_initiates_the_constituency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/int-act-project/int-act-ontology#E79_Part_Addition"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://ontome.net/ns/crmba/B2_Morphological_Building_Section"
   } ]
 } ]
